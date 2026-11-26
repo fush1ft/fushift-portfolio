@@ -125,7 +125,6 @@
 <body id="top">
 <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
 </svg>
@@ -157,10 +156,8 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="container">
       <p class="label">František Ubík · Fushift</p>
-      <h1 id="hero-title">Stavím AI agenty, webové aplikace a nástroje pro <em>servery</em>.</h1>
-      <p class="lead">Jsem František Ubík, vývojář webu a AI expert z Frýdku-Místku. Navrhuji AI agenty a automatizace, self-hosted nástroje pro správu serverů a webové a androidové aplikace.</p>
-      <p class="lead">Píšu v Go, TypeScriptu, Pythonu a Kotlinu. Můj AI agent kharness spravuje Kubernetes cluster a nic nezmění, dokud to neschválí člověk. Keel je jeden webový panel pro více linuxových strojů přes Tailscale.</p>
-      <p class="hero-meta label"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Frýdek-Místek, CZ</p>
+      <h1 id="hero-title">Stavím AI agenty, webové aplikace <span class="nobr">a nástroje</span> pro servery</h1>
+      <p class="lead">Jsem František Ubík, vývojář webu a AI expert z&nbsp;Frýdku-Místku. Navrhuji AI agenty a&nbsp;automatizace, self-hosted nástroje pro správu serverů a&nbsp;webové a&nbsp;androidové aplikace v&nbsp;Go, TypeScriptu, Pythonu a&nbsp;Kotlinu.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#work">Prohlédnout projekty</a>
         <a class="btn" href="https://github.com/fush1ft" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -172,20 +169,14 @@
     <div class="container">
       <div class="section-head">
         <h2 id="work-title">Vybrané projekty</h2>
-        <p>Sedm projektů, na které jsem hrdý. Každý je v provozu nebo open source.</p>
-      </div>
-      <div class="filters" role="group" aria-label="Filtrovat projekty">
-        <button type="button" data-filter="all" aria-pressed="true">Vše</button>
-        <button type="button" data-filter="ai" aria-pressed="false">Agenti a AI</button>
-        <button type="button" data-filter="tools" aria-pressed="false">Vývojářské nástroje</button>
-        <button type="button" data-filter="web" aria-pressed="false">Web</button>
+        <p>Dva hlavní projekty a pět menších. U každého je odkaz na kód nebo na živou verzi.</p>
       </div>
       <ul class="projects">
-        <li class="project" data-cat="ai">
+        <li class="project">
           <a class="card" href="https://github.com/fush1ft/kharness" target="_blank" rel="noopener noreferrer" aria-labelledby="p1-t p1-l">
             <div class="shot"><img src="assets/projects/kharness.webp" alt="Snímek obrazovky: kharness" width="960" height="600" loading="lazy"></div>
             <div class="card-body">
-              <div class="card-meta label"><span>01</span><span>Agenti a AI</span></div>
+              <div class="card-meta label"><span>Agenti a AI</span></div>
               <h3 id="p1-t">kharness</h3>
               <p>AI agent, který spravuje Kubernetes cluster serverů. Nic nezmění, dokud to neschválí člověk.</p>
               <p class="stack">Go · OpenRouter · Kubernetes</p>
@@ -193,11 +184,11 @@
             </div>
           </a>
         </li>
-        <li class="project" data-cat="tools">
+        <li class="project">
           <a class="card" href="https://github.com/fush1ft/keel" target="_blank" rel="noopener noreferrer" aria-labelledby="p2-t p2-l">
             <div class="shot"><img src="assets/projects/keel.webp" alt="Snímek obrazovky: Keel" width="960" height="600" loading="lazy"></div>
             <div class="card-body">
-              <div class="card-meta label"><span>02</span><span>Vývojářské nástroje</span></div>
+              <div class="card-meta label"><span>Vývojářské nástroje</span></div>
               <h3 id="p2-t">Keel</h3>
               <p>Jeden self-hosted webový panel pro více linuxových strojů přes Tailscale. Aktuálně ve verzi 2.0.</p>
               <p class="stack">Go · React</p>
@@ -205,66 +196,13 @@
             </div>
           </a>
         </li>
-        <li class="project" data-cat="web">
-          <a class="card" href="https://github.com/fush1ft/brain.am" target="_blank" rel="noopener noreferrer" aria-labelledby="p3-t p3-l">
-            <div class="shot"><img src="assets/projects/brain.am.webp" alt="Snímek obrazovky: brain.am" width="960" height="600" loading="lazy"></div>
-            <div class="card-body">
-              <div class="card-meta label"><span>03</span><span>Web</span></div>
-              <h3 id="p3-t">brain.am</h3>
-              <p>Zvuk pro soustředění, odpočinek a spánek, generovaný zdarma přímo v prohlížeči. Alternativa k Brain.fm.</p>
-              <p class="stack">Next.js · Web Audio</p>
-              <div class="card-foot"><span class="path">github.com/fush1ft/brain.am</span><span class="go" id="p3-l">Kód <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
-            </div>
-          </a>
-        </li>
-        <li class="project" data-cat="ai">
-          <a class="card" href="https://github.com/fush1ft/summarised" target="_blank" rel="noopener noreferrer" aria-labelledby="p4-t p4-l">
-            <div class="shot"><img src="assets/projects/summarised.webp" alt="Snímek obrazovky: summarised" width="960" height="600" loading="lazy"></div>
-            <div class="card-body">
-              <div class="card-meta label"><span>04</span><span>Agenti a AI</span></div>
-              <h3 id="p4-t">summarised</h3>
-              <p>Nahrávání a AI shrnutí schůzek pro Android, které běží přímo v zařízení. V rané fázi vývoje.</p>
-              <p class="stack">Kotlin · Whisper · llama.cpp</p>
-              <div class="card-foot"><span class="path">github.com/fush1ft/summarised</span><span class="go" id="p4-l">Kód <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
-            </div>
-          </a>
-        </li>
-        <li class="project" data-cat="tools">
-          <a class="card" href="https://github.com/fush1ft/cliftp" target="_blank" rel="noopener noreferrer" aria-labelledby="p5-t p5-l">
-            <div class="shot"><img src="assets/projects/cliftp.webp" alt="Snímek obrazovky: cliftp" width="960" height="600" loading="lazy"></div>
-            <div class="card-body">
-              <div class="card-meta label"><span>05</span><span>Vývojářské nástroje</span></div>
-              <h3 id="p5-t">cliftp</h3>
-              <p>Dvoupanelový FTP klient pro terminál.</p>
-              <p class="stack">Go · Bubble Tea</p>
-              <div class="card-foot"><span class="path">github.com/fush1ft/cliftp</span><span class="go" id="p5-l">Kód <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
-            </div>
-          </a>
-        </li>
-        <li class="project" data-cat="ai">
-          <a class="card" href="https://github.com/fush1ft/hey-grok-android" target="_blank" rel="noopener noreferrer" aria-labelledby="p6-t p6-l">
-            <div class="shot"><img src="assets/projects/hey-grok-android.webp" alt="Snímek obrazovky: hey-grok-android" width="960" height="600" loading="lazy"></div>
-            <div class="card-body">
-              <div class="card-meta label"><span>06</span><span>Agenti a AI</span></div>
-              <h3 id="p6-t">hey-grok-android</h3>
-              <p>Probouzecí fráze „Hey Grok“ pro Android. Zatím neotestováno na skutečném zařízení.</p>
-              <p class="stack">Kotlin · openWakeWord</p>
-              <div class="card-foot"><span class="path">github.com/fush1ft/hey-grok-android</span><span class="go" id="p6-l">Kód <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
-            </div>
-          </a>
-        </li>
-        <li class="project" data-cat="web">
-          <a class="card" href="https://fushift.fun/ss/" aria-labelledby="p7-t p7-l">
-            <div class="shot"><img src="assets/projects/ss.webp" alt="Snímek obrazovky: Sluneční soustava" width="960" height="600" loading="lazy"></div>
-            <div class="card-body">
-              <div class="card-meta label"><span>07</span><span>Web</span></div>
-              <h3 id="p7-t">Sluneční soustava</h3>
-              <p>3D model Sluneční soustavy v prohlížeči se stránkou pro každou z osmi planet i pro Slunce a s QR kódy pro otevření v telefonu.</p>
-              <p class="stack">Three.js · WebGL · JavaScript</p>
-              <div class="card-foot"><span class="path">fushift.fun/ss</span><span class="go" id="p7-l">Otevřít <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
-            </div>
-          </a>
-        </li>
+      </ul>
+      <ul class="repo-list">
+        <li><a href="https://github.com/fush1ft/brain.am" target="_blank" rel="noopener noreferrer"><span class="name">brain.am</span><span class="desc">Zvuk pro soustředění, odpočinek a spánek, generovaný zdarma přímo v prohlížeči. Alternativa k Brain.fm.</span><span class="lang">Next.js · Web Audio</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="https://github.com/fush1ft/summarised" target="_blank" rel="noopener noreferrer"><span class="name">summarised</span><span class="desc">Nahrávání a AI shrnutí schůzek pro Android, které běží přímo v zařízení. V rané fázi vývoje.</span><span class="lang">Kotlin · Whisper · llama.cpp</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="https://github.com/fush1ft/cliftp" target="_blank" rel="noopener noreferrer"><span class="name">cliftp</span><span class="desc">Dvoupanelový FTP klient pro terminál.</span><span class="lang">Go · Bubble Tea</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="https://github.com/fush1ft/hey-grok-android" target="_blank" rel="noopener noreferrer"><span class="name">hey-grok-android</span><span class="desc">Probouzecí fráze „Hey Grok“ pro Android. Zatím neotestováno na skutečném zařízení.</span><span class="lang">Kotlin · openWakeWord</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="https://fushift.fun/ss/"><span class="name">Sluneční soustava</span><span class="desc">3D model Sluneční soustavy v prohlížeči se stránkou pro každou z osmi planet i pro Slunce a s QR kódy pro otevření v telefonu.</span><span class="lang">Three.js · WebGL</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
       </ul>
     </div>
   </section>
@@ -311,7 +249,6 @@
 <script src="vendor/gsap/gsap.min.js" defer></script>
 <script src="vendor/gsap/ScrollTrigger.min.js" defer></script>
 <script src="vendor/gsap/SplitText.min.js" defer></script>
-<script src="vendor/gsap/Flip.min.js" defer></script>
 <script src="js/site.js" defer></script>
 <script src="js/bg-loader.js" defer></script>
 </body>
