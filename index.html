@@ -1,236 +1,318 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="cs">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>František Ubík — Fushift Portfolio</title>
-    <meta name="description" content="Personal developer portfolio of František Ubík (Fushift). Systems builder specializing in full-stack engineering, aviation telemetry, and security research.">
-
-    <!-- Fonts: Instrument Serif (Display) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
-    
-    <!-- Phosphor Icons for a clean, thick technical line weight -->
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    
-    <link rel="stylesheet" href="css/style.css?v=2.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>František Ubík (Fushift) – vývojář webu a AI expert</title>
+<meta name="description" content="Vývojář webu a AI expert z Frýdku-Místku. AI agenti a automatizace, self-hosted nástroje pro servery, webové a androidové aplikace v Go, TypeScriptu, Pythonu a Kotlinu.">
+<meta name="author" content="František Ubík">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#F7F6F3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15140F" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://fushift.fun/">
+<link rel="alternate" type="text/plain" title="llms.txt" href="https://fushift.fun/llms.txt">
+<meta property="og:site_name" content="Fushift">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:type" content="profile">
+<meta property="profile:first_name" content="František">
+<meta property="profile:last_name" content="Ubík">
+<meta property="profile:username" content="fushift">
+<meta property="og:title" content="František Ubík (Fushift) – vývojář webu a AI expert">
+<meta property="og:description" content="Vývojář webu a AI expert z Frýdku-Místku: AI agenti a automatizace, self-hosted nástroje pro infrastrukturu, webové a androidové aplikace.">
+<meta property="og:url" content="https://fushift.fun/">
+<meta property="og:image" content="https://fushift.fun/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fushift – František Ubík, vývojář webu a AI expert">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="František Ubík (Fushift) – vývojář webu a AI expert">
+<meta name="twitter:description" content="Vývojář webu a AI expert z Frýdku-Místku: AI agenti a automatizace, self-hosted nástroje pro infrastrukturu, webové a androidové aplikace.">
+<meta name="twitter:image" content="https://fushift.fun/assets/og.png">
+<meta name="twitter:image:alt" content="Fushift – František Ubík, vývojář webu a AI expert">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://fushift.fun/#person",
+   "name": "František Ubík",
+   "alternateName": [
+    "Fushift",
+    "Franta Ubík"
+   ],
+   "url": "https://fushift.fun/",
+   "image": "https://fushift.fun/assets/og.png",
+   "jobTitle": [
+    "Vývojář webu",
+    "AI expert"
+   ],
+   "description": "Vývojář webu a AI expert z Frýdku-Místku: AI agenti a automatizace, self-hosted nástroje pro infrastrukturu, webové a androidové aplikace.",
+   "knowsAbout": [
+    "Vývoj webu",
+    "Umělá inteligence",
+    "AI agenti",
+    "Automatizace",
+    "Go",
+    "TypeScript",
+    "Python",
+    "Kotlin",
+    "PHP",
+    "Kubernetes",
+    "Self-hosting",
+    "Vývoj aplikací pro Android"
+   ],
+   "knowsLanguage": [
+    "cs",
+    "en"
+   ],
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Frýdek-Místek",
+    "addressCountry": "CZ"
+   },
+   "homeLocation": {
+    "@type": "Place",
+    "name": "Frýdek-Místek, Česko"
+   },
+   "sameAs": [
+    "https://github.com/fush1ft",
+    "https://www.youtube.com/@fushift"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://fushift.fun/#website",
+   "url": "https://fushift.fun/",
+   "name": "Fushift",
+   "alternateName": "František Ubík (Fushift)",
+   "inLanguage": "cs",
+   "author": {
+    "@id": "https://fushift.fun/#person"
+   },
+   "publisher": {
+    "@id": "https://fushift.fun/#person"
+   }
+  },
+  {
+   "@type": "ProfilePage",
+   "@id": "https://fushift.fun/#profile",
+   "url": "https://fushift.fun/",
+   "name": "František Ubík (Fushift) – vývojář webu a AI expert",
+   "isPartOf": {
+    "@id": "https://fushift.fun/#website"
+   },
+   "mainEntity": {
+    "@id": "https://fushift.fun/#person"
+   },
+   "inLanguage": "cs"
+  }
+ ]
+}
+</script>
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script src="js/theme-init.js"></script>
+<link rel="stylesheet" href="vendor/open-props/easings.min.css">
+<link rel="stylesheet" href="vendor/open-props/sizes.min.css">
+<link rel="stylesheet" href="css/site.css">
 </head>
+<body id="top">
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+</svg>
 
-<body>
-    <!-- Top Navigation -->
-    <nav class="nav" aria-label="Main navigation">
-        <div class="container nav-inner">
-            <a href="#home" class="brand">
-                <span class="brand-title">fushift.fun</span>
-            </a>
-            <div class="nav-links">
-                <a href="#projects" class="nav-item">Projects</a>
-                <a href="#arsenal" class="nav-item">Arsenal</a>
-                <a href="#about" class="nav-item">About</a>
-                <a href="#contact" class="nav-btn">Signal</a>
-            </div>
-        </div>
+<a class="skip" href="#main">Přeskočit na obsah</a>
+
+<header class="nav">
+  <div class="container">
+    <a class="wordmark" href="#top">Fushift</a>
+    <nav aria-label="Hlavní navigace">
+      <ul>
+        <li><a href="#work">Projekty</a></li>
+        <li class="opt"><a href="#about">O mně</a></li>
+        <li><a href="#contact">Kontakt</a></li>
+        <li>
+          <button class="theme-toggle" type="button" aria-label="Přepnout na tmavý motiv">
+            <span class="thumb">
+              <svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg>
+              <svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg>
+            </span>
+          </button>
+        </li>
+      </ul>
     </nav>
+  </div>
+</header>
 
-    <!-- Hero Section -->
-    <header id="home" class="hero-section">
-        <div class="container hero-content">
-            <div class="eyebrow-container">
-                <span class="status-dot"></span>
-                <span class="eyebrow-text">OPERATIONAL · NODE C1</span>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <p class="label">František Ubík · Fushift</p>
+      <h1 id="hero-title">Stavím AI agenty, webové aplikace a nástroje pro <em>servery</em>.</h1>
+      <p class="lead">Jsem František Ubík, vývojář webu a AI expert z Frýdku-Místku. Navrhuji AI agenty a automatizace, self-hosted nástroje pro správu serverů a webové a androidové aplikace.</p>
+      <p class="lead">Píšu v Go, TypeScriptu, Pythonu a Kotlinu. Můj AI agent kharness spravuje Kubernetes cluster a nic nezmění, dokud to neschválí člověk. Keel je jeden webový panel pro více linuxových strojů přes Tailscale.</p>
+      <p class="hero-meta label"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Frýdek-Místek, CZ</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#work">Prohlédnout projekty</a>
+        <a class="btn" href="https://github.com/fush1ft" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work" aria-labelledby="work-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="work-title">Vybrané projekty</h2>
+        <p>Sedm projektů, na které jsem hrdý. Každý je v provozu nebo open source.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrovat projekty">
+        <button type="button" data-filter="all" aria-pressed="true">Vše</button>
+        <button type="button" data-filter="ai" aria-pressed="false">Agenti a AI</button>
+        <button type="button" data-filter="tools" aria-pressed="false">Vývojářské nástroje</button>
+        <button type="button" data-filter="web" aria-pressed="false">Web</button>
+      </div>
+      <ul class="projects">
+        <li class="project" data-cat="ai">
+          <a class="card" href="https://github.com/fush1ft/kharness" target="_blank" rel="noopener noreferrer" aria-labelledby="p1-t p1-l">
+            <div class="shot"><img src="assets/projects/kharness.webp" alt="Snímek obrazovky: kharness" width="960" height="600" loading="lazy"></div>
+            <div class="card-body">
+              <div class="card-meta label"><span>01</span><span>Agenti a AI</span></div>
+              <h3 id="p1-t">kharness</h3>
+              <p>AI agent, který spravuje Kubernetes cluster serverů. Nic nezmění, dokud to neschválí člověk.</p>
+              <p class="stack">Go · OpenRouter · Kubernetes</p>
+              <div class="card-foot"><span class="path">github.com/fush1ft/kharness</span><span class="go" id="p1-l">Kód <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
             </div>
-            <h1>Building the future of digital systems.</h1>
-            <p class="subtitle">I'm František, a 14-year-old software developer and systems builder specializing in full-stack engineering, aviation data networks, and security research.</p>
-            <div class="cta-group">
-                <a href="#projects" class="btn btn-primary">Explore Work</a>
-                <a href="#about" class="btn btn-secondary">Read Profile</a>
+          </a>
+        </li>
+        <li class="project" data-cat="tools">
+          <a class="card" href="https://github.com/fush1ft/keel" target="_blank" rel="noopener noreferrer" aria-labelledby="p2-t p2-l">
+            <div class="shot"><img src="assets/projects/keel.webp" alt="Snímek obrazovky: Keel" width="960" height="600" loading="lazy"></div>
+            <div class="card-body">
+              <div class="card-meta label"><span>02</span><span>Vývojářské nástroje</span></div>
+              <h3 id="p2-t">Keel</h3>
+              <p>Jeden self-hosted webový panel pro více linuxových strojů přes Tailscale. Aktuálně ve verzi 2.0.</p>
+              <p class="stack">Go · React</p>
+              <div class="card-foot"><span class="path">github.com/fush1ft/keel</span><span class="go" id="p2-l">Kód <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
             </div>
+          </a>
+        </li>
+        <li class="project" data-cat="web">
+          <a class="card" href="https://github.com/fush1ft/brain.am" target="_blank" rel="noopener noreferrer" aria-labelledby="p3-t p3-l">
+            <div class="shot"><img src="assets/projects/brain.am.webp" alt="Snímek obrazovky: brain.am" width="960" height="600" loading="lazy"></div>
+            <div class="card-body">
+              <div class="card-meta label"><span>03</span><span>Web</span></div>
+              <h3 id="p3-t">brain.am</h3>
+              <p>Zvuk pro soustředění, odpočinek a spánek, generovaný zdarma přímo v prohlížeči. Alternativa k Brain.fm.</p>
+              <p class="stack">Next.js · Web Audio</p>
+              <div class="card-foot"><span class="path">github.com/fush1ft/brain.am</span><span class="go" id="p3-l">Kód <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+            </div>
+          </a>
+        </li>
+        <li class="project" data-cat="ai">
+          <a class="card" href="https://github.com/fush1ft/summarised" target="_blank" rel="noopener noreferrer" aria-labelledby="p4-t p4-l">
+            <div class="shot"><img src="assets/projects/summarised.webp" alt="Snímek obrazovky: summarised" width="960" height="600" loading="lazy"></div>
+            <div class="card-body">
+              <div class="card-meta label"><span>04</span><span>Agenti a AI</span></div>
+              <h3 id="p4-t">summarised</h3>
+              <p>Nahrávání a AI shrnutí schůzek pro Android, které běží přímo v zařízení. V rané fázi vývoje.</p>
+              <p class="stack">Kotlin · Whisper · llama.cpp</p>
+              <div class="card-foot"><span class="path">github.com/fush1ft/summarised</span><span class="go" id="p4-l">Kód <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+            </div>
+          </a>
+        </li>
+        <li class="project" data-cat="tools">
+          <a class="card" href="https://github.com/fush1ft/cliftp" target="_blank" rel="noopener noreferrer" aria-labelledby="p5-t p5-l">
+            <div class="shot"><img src="assets/projects/cliftp.webp" alt="Snímek obrazovky: cliftp" width="960" height="600" loading="lazy"></div>
+            <div class="card-body">
+              <div class="card-meta label"><span>05</span><span>Vývojářské nástroje</span></div>
+              <h3 id="p5-t">cliftp</h3>
+              <p>Dvoupanelový FTP klient pro terminál.</p>
+              <p class="stack">Go · Bubble Tea</p>
+              <div class="card-foot"><span class="path">github.com/fush1ft/cliftp</span><span class="go" id="p5-l">Kód <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+            </div>
+          </a>
+        </li>
+        <li class="project" data-cat="ai">
+          <a class="card" href="https://github.com/fush1ft/hey-grok-android" target="_blank" rel="noopener noreferrer" aria-labelledby="p6-t p6-l">
+            <div class="shot"><img src="assets/projects/hey-grok-android.webp" alt="Snímek obrazovky: hey-grok-android" width="960" height="600" loading="lazy"></div>
+            <div class="card-body">
+              <div class="card-meta label"><span>06</span><span>Agenti a AI</span></div>
+              <h3 id="p6-t">hey-grok-android</h3>
+              <p>Probouzecí fráze „Hey Grok“ pro Android. Zatím neotestováno na skutečném zařízení.</p>
+              <p class="stack">Kotlin · openWakeWord</p>
+              <div class="card-foot"><span class="path">github.com/fush1ft/hey-grok-android</span><span class="go" id="p6-l">Kód <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+            </div>
+          </a>
+        </li>
+        <li class="project" data-cat="web">
+          <a class="card" href="https://fushift.fun/ss/" aria-labelledby="p7-t p7-l">
+            <div class="shot"><img src="assets/projects/ss.webp" alt="Snímek obrazovky: Sluneční soustava" width="960" height="600" loading="lazy"></div>
+            <div class="card-body">
+              <div class="card-meta label"><span>07</span><span>Web</span></div>
+              <h3 id="p7-t">Sluneční soustava</h3>
+              <p>3D model Sluneční soustavy v prohlížeči se stránkou pro každou z osmi planet i pro Slunce a s QR kódy pro otevření v telefonu.</p>
+              <p class="stack">Three.js · WebGL · JavaScript</p>
+              <div class="card-foot"><span class="path">fushift.fun/ss</span><span class="go" id="p7-l">Otevřít <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section about" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head"><h2 id="about-title">O mně</h2></div>
+      <div class="about-grid">
+        <div class="prose">
+          <p>Zaměřuji se na AI agenty a automatizaci, které odvedou skutečnou práci a přitom zůstanou pod kontrolou člověka. Dále stavím self-hosted nástroje pro infrastrukturu a webové a androidové aplikace.</p>
+          <p>Většinu svých projektů provozuji na vlastních serverech. Záleží mi na softwaru, který je rychlý, otevřeně říká, co dělá, a příjemně se používá.</p>
         </div>
-    </header>
+        <dl class="stack-list">
+          <div><dt class="label">Jazyky</dt><dd>Go, TypeScript, Python, Kotlin, PHP</dd></div>
+          <div><dt class="label">Zaměření</dt><dd>AI agenti a automatizace, self-hosting a infrastruktura, webové a androidové aplikace</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects-section">
-        <div class="container">
-            <div class="section-head reveal">
-                <div class="kicker">Portfolio</div>
-                <h2>Featured Projects</h2>
-                <p class="section-sub">Production-grade systems running live on self-hosted environments.</p>
-            </div>
-            
-            <div class="grid">
-                <a href="/atis/" class="card project-card reveal">
-                    <div class="card-header">
-                        <span class="tag tag-blue">Aviation</span>
-                        <i class="ph-bold ph-broadcast card-icon" aria-hidden="true"></i>
-                    </div>
-                    <h3>ATIS Monitor</h3>
-                    <p class="text-muted">Automated weather and terminal information service feed for Czech airports, pulling raw telemetry and parsing active runways and wind vectors.</p>
-                    <div class="card-footer">
-                        <span class="tech-spec">PHP · Meteo API</span>
-                    </div>
-                </a>
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="contact-title">Kontakt</h2>
+        <p>Nejrychleji mě zastihnete na Discordu.</p>
+      </div>
+      <ul class="contact-list">
+        <li><a href="mailto:fushift@gmail.com"><span class="label">E-mail</span><span class="value">fushift@gmail.com</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><div class="row"><span class="label">Discord</span><span class="value">fushift</span></div></li>
+        <li><a href="https://github.com/fush1ft" target="_blank" rel="noopener noreferrer"><span class="label">GitHub</span><span class="value">github.com/fush1ft</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="https://www.youtube.com/@fushift" target="_blank" rel="noopener noreferrer"><span class="label">YouTube</span><span class="value">@fushift</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
 
-                <a href="/24tab/" class="card project-card reveal">
-                    <div class="card-header">
-                        <span class="tag tag-blue">Aviation telemetry</span>
-                        <i class="ph-bold ph-airplane-takeoff card-icon" aria-hidden="true"></i>
-                    </div>
-                    <h3>24TAB Airspace</h3>
-                    <p class="text-muted">A professional-grade real-time airspace tracking panel utilizing server-sent events (SSE) and fast data pipeline execution to display active traffic.</p>
-                    <div class="card-footer">
-                        <span class="tech-spec">SSE · Node.js</span>
-                    </div>
-                </a>
+<footer class="footer">
+  <div class="container">
+    <div class="small"><p>© 2026 František Ubík</p><p>fushift.fun</p></div>
+    <a href="#top">Zpět nahoru</a>
+  </div>
+</footer>
 
-                <a href="/vpc/" class="card project-card reveal">
-                    <div class="card-header">
-                        <span class="tag tag-green">Communications</span>
-                        <i class="ph-bold ph-phone card-icon" aria-hidden="true"></i>
-                    </div>
-                    <h3>Virtual Call Center (VPC)</h3>
-                    <p class="text-muted">A comprehensive virtual call center routing engine and management dashboard [currently offline] built for team-level telephony controls.</p>
-                    <div class="card-footer">
-                        <span class="tech-spec">Docker · PostgreSQL</span>
-                    </div>
-                </a>
-
-                <a href="/worldview/" class="card project-card reveal">
-                    <div class="card-header">
-                        <span class="tag tag-amber">Geospatial</span>
-                        <i class="ph-bold ph-globe card-icon" aria-hidden="true"></i>
-                    </div>
-                    <h3>Nox WorldView</h3>
-                    <p class="text-muted">Live satellite telemetry tracking and active orbital visualization system displaying real-time space asset passes.</p>
-                    <div class="card-footer">
-                        <span class="tech-spec">PHP · WebGL</span>
-                    </div>
-                </a>
-
-                <a href="/streamcinema/" class="card project-card reveal">
-                    <div class="card-header">
-                        <span class="tag tag-blue">Media Hub</span>
-                        <i class="ph-bold ph-play-circle card-icon" aria-hidden="true"></i>
-                    </div>
-                    <h3>StreamCinema</h3>
-                    <p class="text-muted">A private high-performance media server with client-side library visualization, hero carousels, and watch progression memory.</p>
-                    <div class="card-footer">
-                        <span class="tech-spec">Node.js · Video</span>
-                    </div>
-                </a>
-
-                <a href="/printwatch/" class="card project-card reveal">
-                    <div class="card-header">
-                        <span class="tag tag-red">Diagnostics</span>
-                        <i class="ph-bold ph-printer card-icon" aria-hidden="true"></i>
-                    </div>
-                    <h3>PrintWatch</h3>
-                    <p class="text-muted">Remote 3D printing control suite incorporating OctoPrint camera telemetry feeds and real-time execution safety audits.</p>
-                    <div class="card-footer">
-                        <span class="tech-spec">OctoPrint · Python</span>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Technical Arsenal -->
-    <section id="arsenal" class="arsenal-section">
-        <div class="container">
-            <div class="section-head reveal">
-                <div class="kicker">Capabilities</div>
-                <h2>Technical Arsenal</h2>
-            </div>
-            
-            <div class="arsenal-box reveal">
-                <div class="terminal-header">
-                    <div class="terminal-dots">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
-                    <span class="terminal-title">fush1ft@ops:~</span>
-                </div>
-                <div class="terminal-body">
-                    <p><span class="prompt">fush1ft@ops:~$</span> <kbd class="command">list-capabilities</kbd></p>
-                    <p class="response-line"><span class="label">Languages:</span> <kbd class="value">TypeScript, Python, Kotlin, PHP, CSS3</kbd></p>
-                    <p class="response-line"><span class="label">Security:</span> <kbd class="value">Kali Linux, Network Traffic Analysis, Vulnerability Auditing</kbd></p>
-                    <p class="response-line"><span class="label">Hardware:</span> <kbd class="value">ESP32 microcontrollers, Raspberry Pi 5, Pioneer DDJ-200</kbd></p>
-                    <p class="response-line"><span class="label">Interests:</span> <kbd class="value">Aviation Telemetry, WebGL Graphics, Sound Synthesis, DJing</kbd></p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Profile Section -->
-    <section id="about" class="about-section">
-        <div class="container">
-            <div class="card about-card reveal">
-                <div class="about-grid">
-                    <div class="about-details">
-                        <div class="kicker">Profile</div>
-                        <h2>Digital Intelligence</h2>
-                        <p>Based in Frýdek-Místek, Czech Republic, I bridge design details with hard-nosed back-end engineering. I run self-hosted nodes, design lightweight real-time layouts, and build defensive security prototypes.</p>
-                        <p>My workflow focuses on verified logic, minimal dependencies, and high visual standards. I believe that clean engineering shouldn't look boring.</p>
-                        <div class="status-badge">
-                            <span class="status-title">Status:</span>
-                            <span class="status-value">Tier-1 Operator // Age 14</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <div class="section-head reveal">
-                <div class="kicker">Signal</div>
-                <h2>Connect</h2>
-                <p class="section-sub">Direct channels for technical discussions, project review, or inquiries.</p>
-            </div>
-            
-            <div class="contact-grid">
-                <a href="https://github.com/fush1ft" target="_blank" rel="noopener noreferrer" class="contact-card reveal">
-                    <div class="contact-icon-wrapper">
-                        <i class="ph-bold ph-github-logo" aria-hidden="true"></i>
-                    </div>
-                    <div class="contact-info">
-                        <div class="label">Source Code</div>
-                        <div class="value">github.com/fush1ft</div>
-                    </div>
-                    <i class="ph-bold ph-arrow-up-right arrow-icon" aria-hidden="true"></i>
-                </a>
-                
-                <a href="https://discord.com/users/793771510841737219" target="_blank" rel="noopener noreferrer" class="contact-card reveal">
-                    <div class="contact-icon-wrapper">
-                        <i class="ph-bold ph-discord-logo" aria-hidden="true"></i>
-                    </div>
-                    <div class="contact-info">
-                        <div class="label">Direct Comms</div>
-                        <div class="value">Discord / fush1ft_404</div>
-                    </div>
-                    <i class="ph-bold ph-arrow-up-right arrow-icon" aria-hidden="true"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-inner">
-            <p>&copy; 2026 František Ubík. Handcrafted under constraint.</p>
-            <div class="footer-links">
-                <a href="https://fushift.fun" target="_blank" rel="noopener noreferrer">fushift.fun</a>
-                <span class="dot-separator"></span>
-                <a href="#home">Back to Top</a>
-            </div>
-        </div>
-    </footer>
-
-    <script src="js/main.js"></script>
+<script src="vendor/gsap/gsap.min.js" defer></script>
+<script src="vendor/gsap/ScrollTrigger.min.js" defer></script>
+<script src="vendor/gsap/SplitText.min.js" defer></script>
+<script src="vendor/gsap/Flip.min.js" defer></script>
+<script src="js/site.js" defer></script>
+<script src="js/bg-loader.js" defer></script>
 </body>
-
 </html>
